@@ -1,0 +1,34 @@
+{
+  "title": "Pólya and Berezin Inequalities for Electromagnetic Cavities: Failure on Thin Pillboxes, a Polarization Split, and the Sharp Berezin Bound on the Ball",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/maxwell-polya-berezin-trichotomy",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "Pólya-type inequalities for the Maxwell operator in a perfectly conducting cavity. No such inequality, for the counting function or a Riesz mean, holds over all bounded domains; thin circular pillboxes give a short example of a fact that follows from work of Ferraresso and Provenzano. On the unit ball the TE modes satisfy Pólya's inequality, so every violation is due to the TM modes. The sharp Berezin mean inequality holds on the unit ball at every spectral level, with a computer-assisted proof using integer interval arithmetic. Selected steps are checked in Lean 4; the analysis and the numerical enclosures are not.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Maxwell operator",
+    "electromagnetic cavity",
+    "Pólya's conjecture",
+    "Berezin inequality",
+    "Riesz means",
+    "Riccati-Bessel functions",
+    "Langer transformation",
+    "Airy functions",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,21 @@
+import MaxwellTrichotomy
+#print axioms MaxwellTrichotomy.pillbox_small
+#print axioms MaxwellTrichotomy.no_uniform_volume_bound
+#print axioms MaxwellTrichotomy.te_le_weyl
+#print axioms MaxwellTrichotomy.te_riesz_le
+#print axioms MaxwellTrichotomy.oddSum_eq
+#print axioms MaxwellTrichotomy.turning_bound
+#print axioms MaxwellTrichotomy.max_tail
+#print axioms MaxwellTrichotomy.berezin_constant
+#print axioms MaxwellTrichotomy.ball_weyl
+#print axioms MaxwellTrichotomy.ball_berezin
+#print axioms MaxwellTrichotomy.cmax_form
+#print axioms MaxwellTrichotomy.hermite_quarter
+#print axioms MaxwellTrichotomy.langer_osc
+#print axioms MaxwellTrichotomy.langer_evan
+#print axioms MaxwellTrichotomy.third_deriv_poly
+#print axioms MaxwellTrichotomy.b_mono_quad
+#print axioms MaxwellTrichotomy.loss_scaling
+#print axioms MaxwellTrichotomy.tail_budget
+#print axioms MaxwellTrichotomy.airy_tail_assembly
+#print axioms MaxwellTrichotomy.all_k_of_tail_and_certificate

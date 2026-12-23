@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Pólya and Berezin Inequalities for Electromagnetic Cavities: Failure on Thin Pillboxes, a Polarization Split, and the Sharp Berezin Bound on the Ball"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: 2026-12-23
+version: "1.0"
+repository-code: https://github.com/mik-tf/maxwell-polya-berezin-trichotomy
+license: CC-BY-4.0
+keywords:
+  - Maxwell operator
+  - electromagnetic cavity
+  - Pólya's conjecture
+  - Berezin inequality
+  - Riesz means
+  - Riccati-Bessel functions
+  - Langer transformation
+  - Airy functions
+  - Lean 4
