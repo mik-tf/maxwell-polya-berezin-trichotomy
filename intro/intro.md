@@ -24,7 +24,7 @@ header_title: "How many waves fit in a metal box?"
 
 **Keywords.** Maxwell cavity, Weyl's law, Pólya conjecture, Berezin inequality, electromagnetic modes, ball.
 
-*Version v1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version v1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25569905](https://doi.org/10.5281/zenodo.25569905). CC BY 4.0.*
 
 The research paper is *Pólya and Berezin Inequalities for Electromagnetic Cavities: Failure on Thin Pillboxes, a Polarization Split, and the Sharp Berezin Bound on the Ball* [Per26], by the same author. It has the proofs, the code and the data. This text has the idea, in words.
 

@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Maxwell operator; electromagnetic cavity; Pólya's conjecture; Berezin inequality; Riesz means; Riccati-Bessel functions; Langer transformation; Airy functions; Lean 4.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25569905](https://doi.org/10.5281/zenodo.25569905). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -436,7 +436,7 @@ The following files accompany this paper.
 
 What each of these checks, and what rests on the text alone, is stated in Sections 9 and 10.
 
-The code and data are archived at https://github.com/mik-tf/maxwell-polya-berezin-trichotomy; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/maxwell-polya-berezin-trichotomy (DOI: 10.5281/zenodo.25569905).
 
 # Concluding remarks {#sec.concluding}
 
